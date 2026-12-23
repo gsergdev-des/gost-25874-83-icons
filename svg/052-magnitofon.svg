@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>052 Магнитофон</title>
+<desc>ГОСТ 25874-83, символ 052. Высота 0,66a, ширина 1,46a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="17.5" cy="37.5" r="15.5"/>
+<circle cx="57.5" cy="37.5" r="15.5"/>
+<path d="M17.5 53L57.5 53"/>
+</g>
+</svg>

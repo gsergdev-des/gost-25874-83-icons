@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>023 Переключатель каналов, программ</title>
+<desc>ГОСТ 25874-83, символ 023. Высота 0,94a, ширина 0,98a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="37.5" cy="38.25" r="18.3"/>
+<path d="M37.5 38.25L37.5 10.55"/>
+<path d="M37.5 38.25L61.489 52.1"/>
+<path d="M37.5 38.25L13.511 52.1"/>
+</g>
+</svg>

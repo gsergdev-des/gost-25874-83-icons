@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>171 Заправка магнитной ленты</title>
+<desc>ГОСТ 25874-83, символ 171. Высота 1,20a, ширина 1,00a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="40.85" cy="38.5" r="19.7"/>
+<path d="M29.951 8.938L39.571 10.634L33.292 18.117"/>
+<path d="M40.85 66.5A28 28 0 0 1 33.132 11.585L39.571 10.634"/>
+</g>
+</svg>

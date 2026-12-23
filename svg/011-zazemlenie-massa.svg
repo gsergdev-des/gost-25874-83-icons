@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>011 Заземление, масса</title>
+<desc>ГОСТ 25874-83, символ 011. Высота 1,30a, ширина 0,79a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<path d="M37.5 5L37.5 57"/>
+<path d="M17.75 57L57.25 57"/>
+<path d="M24 63L51 63"/>
+<path d="M30.5 69L44.5 69"/>
+</g>
+</svg>

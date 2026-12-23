@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>003 Постоянный ток</title>
+<desc>ГОСТ 25874-83, символ 003. Высота 0,36a, ширина 1,40a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="4" stroke-miterlimit="12">
+<path d="M2.5 30.5L72.5 30.5"/>
+<path d="M2.5 44.5h17M29 44.5h17M55.5 44.5h17"/>
+</g>
+</svg>

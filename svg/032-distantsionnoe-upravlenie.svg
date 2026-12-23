@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>032 Дистанционное управление</title>
+<desc>ГОСТ 25874-83, символ 032. Высота 1,04a, ширина 1,04a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<rect x="12.5" y="12.5" width="50" height="50"/>
+<path d="M12.5 62.5L50.586 24.414"/>
+<path d="M46.893 38.196L50.586 24.414L36.804 28.107"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>044 Тюнер, радиоприемник</title>
+<desc>ГОСТ 25874-83, символ 044. Высота 1,34a, ширина 0,68a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<rect x="21.5" y="38" width="32" height="32"/>
+<path d="M24.798 4L27.108 4L37.5 22L47.892 4L50.202 4L37.5 26Z" fill="#000" stroke="none"/>
+<path d="M37.5 4L37.5 38"/>
+</g>
+</svg>

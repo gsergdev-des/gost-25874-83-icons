@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>115 Видеоконтрольное устройство цветного изображения</title>
+<desc>ГОСТ 25874-83, символ 115. Высота 0,92a, ширина 1,18a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<path d="M9 14.5L9 60.5"/>
+<path d="M66 14.5L66 60.5"/>
+<path d="M16.31 23.479A55.2 55.2 0 0 1 58.69 23.479A55.2 55.2 0 0 1 58.69 51.521A55.2 55.2 0 0 1 16.31 51.521A55.2 55.2 0 0 1 16.31 23.479Z"/>
+<circle cx="37.5" cy="30.2" r="5.5" fill="#000" stroke="none"/>
+<circle cx="29.6" cy="43.5" r="5.5" fill="#000" stroke="none"/>
+<circle cx="45.4" cy="43.5" r="5.5" fill="#000" stroke="none"/>
+</g>
+</svg>

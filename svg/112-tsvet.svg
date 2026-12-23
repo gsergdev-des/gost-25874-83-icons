@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>112 Цвет (квалифицирующий символ)</title>
+<desc>ГОСТ 25874-83, символ 112. Высота 1,25a, ширина 1,34a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="37.5" cy="19.75" r="13.5" fill="#000" stroke="none"/>
+<circle cx="17.5" cy="55.25" r="13.5" fill="#000" stroke="none"/>
+<circle cx="57.5" cy="55.25" r="13.5" fill="#000" stroke="none"/>
+</g>
+</svg>

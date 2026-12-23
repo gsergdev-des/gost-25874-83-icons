@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>016 Сигнальная лампа</title>
+<desc>ГОСТ 25874-83, символ 016. Высота 1,16a, ширина 1,16a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="37.5" cy="37.5" r="28"/>
+<path d="M17.701 17.701L57.299 57.299"/>
+<path d="M57.299 17.701L17.701 57.299"/>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>028 Пауза, перерыв</title>
+<desc>ГОСТ 25874-83, символ 028. Высота 1,16a, ширина 1,16a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="37.5" cy="37.5" r="28"/>
+<path d="M9.5 37.5L22.5 37.5L37.5 64.5L52.5 37.5L65.5 37.5"/>
+</g>
+</svg>

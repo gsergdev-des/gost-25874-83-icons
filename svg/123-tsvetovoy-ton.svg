@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>123 Цветовой тон</title>
+<desc>ГОСТ 25874-83, символ 123. Высота 0,52a, ширина 1,42a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<path d="M35.9 49L35.9 47L2 27L2 49ZM31.964 47L4 47L4 30.502Z" fill="#000" stroke="none" fill-rule="evenodd"/>
+<path d="M39.1 49L39.1 47L73 27L73 49ZM43.036 47L71 47L71 30.502Z" fill="#000" stroke="none" fill-rule="evenodd"/>
+<circle cx="37.5" cy="26.8" r="3.8" fill="#000" stroke="none"/>
+<circle cx="32.2" cy="35.8" r="3.8" fill="#000" stroke="none"/>
+<circle cx="42.8" cy="35.8" r="3.8" fill="#000" stroke="none"/>
+</g>
+</svg>

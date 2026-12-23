@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>183 Кварц</title>
+<desc>ГОСТ 25874-83, символ 183. Высота 1,33a, ширина 1,04a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="3" stroke-miterlimit="12">
+<rect x="13" y="25.75" width="49" height="23.5"/>
+<path d="M17 18.5L58 18.5"/>
+<path d="M17 56.5L58 56.5"/>
+<path d="M37.5 4.25L37.5 18.5"/>
+<path d="M37.5 56.5L37.5 70.75"/>
+</g>
+</svg>

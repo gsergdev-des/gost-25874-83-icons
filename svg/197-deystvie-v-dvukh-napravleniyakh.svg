@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>197 Действие в двух направлениях от исходной точки</title>
+<desc>ГОСТ 25874-83, символ 197. Высота 0,36a, ширина 1,48a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="3" stroke-miterlimit="12">
+<path d="M3.5 37.5L71.5 37.5"/>
+<path d="M16.838 29.799L3.5 37.5L16.838 45.201"/>
+<path d="M58.162 45.201L71.5 37.5L58.162 29.799"/>
+<circle cx="37.5" cy="37.5" r="7" fill="#000" stroke="none"/>
+</g>
+</svg>

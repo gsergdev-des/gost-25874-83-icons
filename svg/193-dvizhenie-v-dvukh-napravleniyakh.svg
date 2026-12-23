@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>193 Движение в двух направлениях</title>
+<desc>ГОСТ 25874-83, символ 193. Высота 0,36a, ширина 1,50a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="3" stroke-miterlimit="12">
+<path d="M3 37.5L72 37.5"/>
+<path d="M16.338 29.799L3 37.5L16.338 45.201"/>
+<path d="M58.662 45.201L72 37.5L58.662 29.799"/>
+</g>
+</svg>

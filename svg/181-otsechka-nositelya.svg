@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>181 Отсечка носителя</title>
+<desc>ГОСТ 25874-83, символ 181. Высота 1,20a, ширина 0,50a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="4" stroke-miterlimit="12">
+<path d="M25 40.062L50 25.628L50 27.938L25 42.372Z" fill="#000" stroke="none"/>
+<path d="M25 47.062L50 32.628L50 34.938L25 49.372Z" fill="#000" stroke="none"/>
+<path d="M35.5 7.5L39.5 7.5L39.5 32.845L35.5 35.155Z" fill="#000" stroke="none"/>
+<path d="M35.5 42.155L39.5 39.845L39.5 67.5L35.5 67.5Z" fill="#000" stroke="none"/>
+</g>
+</svg>

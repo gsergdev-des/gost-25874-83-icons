@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>079 Магнитная запись с наложением</title>
+<desc>ГОСТ 25874-83, символ 079. Высота 1,30a, ширина 1,36a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="17.5" cy="23" r="13"/>
+<circle cx="57.5" cy="23" r="13"/>
+<path d="M17.5 36L57.5 36"/>
+<path d="M37.5 74L37.5 39"/>
+<path d="M44.134 50.49L37.5 39L30.866 50.49"/>
+<path d="M44.134 65.49L37.5 54L30.866 65.49"/>
+</g>
+</svg>

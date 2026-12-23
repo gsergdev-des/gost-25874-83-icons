@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>099 Поиск метки при перемотке</title>
+<desc>ГОСТ 25874-83, символ 099. Высота 1,08a, ширина 1,49a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<path d="M72.75 47.5L46.305 32.232L46.305 62.768Z"/>
+<path d="M41.9 47.5L15.455 32.232L15.455 62.768Z"/>
+<path d="M0.25 47.5L15.455 47.5"/>
+<path d="M30.1 19.314L37.5 11.914L44.9 19.314"/>
+<circle cx="37.5" cy="23" r="3.5" fill="#000" stroke="none"/>
+</g>
+</svg>

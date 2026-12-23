@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>190 Выпрямитель (без указания типа)</title>
+<desc>ГОСТ 25874-83, символ 190. Высота 0,80a, ширина 1,44a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="3" stroke-miterlimit="12">
+<path d="M19 20.098L49.141 37.5L19 54.902Z"/>
+<path d="M53.641 17.5L53.641 57.5"/>
+<path d="M1.5 37.5L18.5 37.5"/>
+<path d="M53.641 37.5L73.5 37.5"/>
+</g>
+</svg>

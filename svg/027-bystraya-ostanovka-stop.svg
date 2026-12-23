@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>027 Быстрая остановка, стоп</title>
+<desc>ГОСТ 25874-83, символ 027. Высота 1,16a, ширина 1,16a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="37.5" cy="37.5" r="28"/>
+<path d="M37.5 63.5L14.983 24.5L60.017 24.5Z"/>
+<path d="M37.5 48L28.407 32.25L46.593 32.25Z"/>
+</g>
+</svg>

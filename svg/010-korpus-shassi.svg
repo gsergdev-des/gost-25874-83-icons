@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>010 Корпус, шасси</title>
+<desc>ГОСТ 25874-83, символ 010. Высота 1,25a, ширина 0,91a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<path d="M37.5 6.25L37.5 55.75"/>
+<path d="M19.373 54.75L56.782 54.75L55.627 56.75L18.218 56.75Z" fill="#000" stroke="none"/>
+<path d="M18.795 55.75L21.105 55.75L13.599 68.75L11.29 68.75Z" fill="#000" stroke="none"/>
+<path d="M36.345 55.75L38.655 55.75L31.149 68.75L28.84 68.75Z" fill="#000" stroke="none"/>
+<path d="M53.895 55.75L56.205 55.75L48.699 68.75L46.39 68.75Z" fill="#000" stroke="none"/>
+</g>
+</svg>

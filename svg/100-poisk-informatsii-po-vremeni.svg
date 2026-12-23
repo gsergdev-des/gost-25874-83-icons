@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>100 Поиск информации по времени</title>
+<desc>ГОСТ 25874-83, символ 100. Высота 1,10a, ширина 1,00a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<path d="M12.8 58.314L20.2 50.914L27.6 58.314"/>
+<circle cx="20.2" cy="62" r="3.5" fill="#000" stroke="none"/>
+<path d="M38.5 13V55A12 12 0 0 0 61.095 60.634"/>
+<path d="M38.5 26.5L50.5 26.5"/>
+</g>
+</svg>

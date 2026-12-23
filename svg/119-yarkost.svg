@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>119 Яркость</title>
+<desc>ГОСТ 25874-83, символ 119. Высота 1,40a, ширина 1,40a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="37.5" cy="37.5" r="25"/>
+<path d="M66.5 37.5L72.5 37.5"/>
+<path d="M58.006 58.006L62.249 62.249"/>
+<path d="M37.5 66.5L37.5 72.5"/>
+<path d="M16.994 58.006L12.751 62.249"/>
+<path d="M8.5 37.5L2.5 37.5"/>
+<path d="M16.994 16.994L12.751 12.751"/>
+<path d="M37.5 8.5L37.5 2.5"/>
+<path d="M58.006 16.994L62.249 12.751"/>
+</g>
+</svg>

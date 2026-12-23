@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>083 Контроль с ленты в процессе проведения магнитной записи</title>
+<desc>ГОСТ 25874-83, символ 083. Высота 1,26a, ширина 1,30a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="19" cy="20" r="13"/>
+<circle cx="56" cy="20" r="13"/>
+<path d="M19 33L56 33"/>
+<path d="M31 69L31 36"/>
+<path d="M37.634 47.49L31 36L24.366 47.49"/>
+<path d="M43.5 33L43.5 53L66 53"/>
+<path d="M55.51 59.634L67 53L55.51 46.366"/>
+</g>
+</svg>

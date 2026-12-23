@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>192 Движение в одном направлении</title>
+<desc>ГОСТ 25874-83, символ 192. Высота 0,36a, ширина 1,49a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="3" stroke-miterlimit="12">
+<path d="M0.25 37.5L71.75 37.5"/>
+<path d="M58.412 45.201L71.75 37.5L58.412 29.799"/>
+</g>
+</svg>

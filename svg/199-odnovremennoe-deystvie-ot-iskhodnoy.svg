@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>199 Одновременное действие от исходной точки и обратно</title>
+<desc>ГОСТ 25874-83, символ 199. Высота 0,36a, ширина 1,49a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="3" stroke-miterlimit="12">
+<circle cx="7.25" cy="37.5" r="7" fill="#000" stroke="none"/>
+<path d="M7.5 37.5L32.5 37.5"/>
+<path d="M19.162 45.201L32.5 37.5L19.162 29.799"/>
+<path d="M74.75 37.5L41.5 37.5"/>
+<path d="M54.838 29.799L41.5 37.5L54.838 45.201"/>
+</g>
+</svg>

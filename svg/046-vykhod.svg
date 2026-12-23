@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>046 Выход</title>
+<desc>ГОСТ 25874-83, символ 046. Высота 1,00a, ширина 1,46a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="26" cy="37.5" r="24"/>
+<path d="M26 37.5L72 37.5"/>
+<path d="M57.912 45.634L72 37.5L57.912 29.366"/>
+</g>
+</svg>

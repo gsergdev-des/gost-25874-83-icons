@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>017 Лампа освещения, подсветка</title>
+<desc>ГОСТ 25874-83, символ 017. Высота 1,32a, ширина 1,34a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="37.5" cy="37.5" r="18.75"/>
+<path d="M30 20.3L30 6L45 6L45 20.3"/>
+<path d="M62 37.5L71 37.5"/>
+<path d="M54.824 54.824L61.188 61.188"/>
+<path d="M37.5 62L37.5 71"/>
+<path d="M20.176 54.824L13.812 61.188"/>
+<path d="M13 37.5L4 37.5"/>
+<path d="M20.176 20.176L13.812 13.812"/>
+<path d="M54.824 20.176L61.188 13.812"/>
+<path d="M37.5 62L37.5 71"/>
+</g>
+</svg>

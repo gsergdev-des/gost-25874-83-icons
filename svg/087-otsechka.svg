@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>087 Отсечка</title>
+<desc>ГОСТ 25874-83, символ 087. Высота 0,66a, ширина 1,36a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="17.5" cy="35" r="13"/>
+<circle cx="57.5" cy="35" r="13"/>
+<path d="M17.5 48L34.35 48"/>
+<path d="M40.65 48L57.5 48"/>
+<path d="M36.659 42L38.969 42L32.041 54L29.731 54Z" fill="#000" stroke="none"/>
+<path d="M42.959 42L45.269 42L38.341 54L36.031 54Z" fill="#000" stroke="none"/>
+</g>
+</svg>

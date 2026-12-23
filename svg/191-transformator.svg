@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>191 Трансформатор</title>
+<desc>ГОСТ 25874-83, символ 191. Высота 1,44a, ширина 0,80a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="3" stroke-miterlimit="12">
+<circle cx="37.5" cy="27.25" r="18.5"/>
+<circle cx="37.5" cy="47.75" r="18.5"/>
+<path d="M37.5 1.5L37.5 8.75"/>
+<path d="M37.5 66.25L37.5 73.5"/>
+</g>
+</svg>

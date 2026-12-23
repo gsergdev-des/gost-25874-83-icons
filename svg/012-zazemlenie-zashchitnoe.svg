@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>012 Заземление защитное</title>
+<desc>ГОСТ 25874-83, символ 012. Высота 1,16a, ширина 1,16a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="37.5" cy="37.5" r="28"/>
+<path d="M37.5 17.5L37.5 43.5"/>
+<path d="M17.5 43.5L57.5 43.5"/>
+<path d="M24.25 49.5L50.75 49.5"/>
+<path d="M30.25 55.5L44.75 55.5"/>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>053 Стереофонический магнитофон</title>
+<desc>ГОСТ 25874-83, символ 053. Высота 1,00a, ширина 1,48a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="14.5" cy="38" r="13"/>
+<circle cx="60.5" cy="38" r="13"/>
+<path d="M14.5 51L60.5 51"/>
+<circle cx="31.6" cy="12.5" r="9.5"/>
+<path d="M37.5 5.054A9.5 9.5 0 1 1 37.5 19.946"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>103 Установка нуля</title>
+<desc>ГОСТ 25874-83, символ 103. Высота 0,80a, ширина 1,28a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<ellipse cx="37.5" cy="37.5" rx="11.2" ry="19"/>
+<path d="M5.5 25L18 37.5L5.5 50L5.5 47.172L15.172 37.5L5.5 27.828Z" fill="#000" stroke="none"/>
+<path d="M69.5 25L57 37.5L69.5 50L69.5 47.172L59.828 37.5L69.5 27.828Z" fill="#000" stroke="none"/>
+</g>
+</svg>

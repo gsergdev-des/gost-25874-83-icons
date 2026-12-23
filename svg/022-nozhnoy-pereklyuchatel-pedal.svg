@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>022 Ножной переключатель, педаль</title>
+<desc>ГОСТ 25874-83, символ 022. Высота 1,00a, ширина 1,20a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<path d="M7.5 59L67.5 59" stroke-width="4"/>
+<path d="M8.6 58L59.3 28.728"/>
+<path d="M25.6 11.94Q38 16.5 51.4 30.2"/>
+<path d="M35.673 25.477L51.311 29.961L47.375 14.177"/>
+</g>
+</svg>

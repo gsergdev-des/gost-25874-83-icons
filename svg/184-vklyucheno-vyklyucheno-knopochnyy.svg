@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>184 Включено/выключено, кнопочный переключатель с одним фиксированным положением</title>
+<desc>ГОСТ 25874-83, символ 184. Высота 1,20a, ширина 1,20a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="4" stroke-miterlimit="12">
+<circle cx="37.5" cy="37.5" r="28"/>
+<path d="M9.824 33.25L65.176 33.25"/>
+<path d="M37.5 33.25L37.5 65.5"/>
+</g>
+</svg>

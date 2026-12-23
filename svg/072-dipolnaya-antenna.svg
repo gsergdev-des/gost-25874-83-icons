@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>072 Дипольная антенна</title>
+<desc>ГОСТ 25874-83, символ 072. Высота 1,10a, ширина 1,24a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<path d="M6.5 14L32.5 14" stroke-width="4"/>
+<path d="M31.5 13L31.5 67"/>
+<path d="M42.5 14L68.5 14" stroke-width="4"/>
+<path d="M43.5 13L43.5 67"/>
+</g>
+</svg>

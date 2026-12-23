@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>102 Шумопонижение</title>
+<desc>ГОСТ 25874-83, символ 102. Высота 0,78a, ширина 1,46a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<path d="M69.5 51L69.5 49L1 31L1 51ZM61.631 49L3 49L3 33.593Z" fill="#000" stroke="none" fill-rule="evenodd"/>
+<path d="M66.5 12L66.5 46.4"/>
+<path d="M59.866 34.91L66.5 46.4L73.134 34.91"/>
+</g>
+</svg>

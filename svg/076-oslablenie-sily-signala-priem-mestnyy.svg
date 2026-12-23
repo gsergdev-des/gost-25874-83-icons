@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>076 Ослабление силы сигнала, прием местный и дальний</title>
+<desc>ГОСТ 25874-83, символ 076. Высота 1,04a, ширина 1,04a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<rect x="12.5" y="12.5" width="50" height="50"/>
+<path d="M37.5 12.5L37.5 62.5"/>
+<path d="M15.762 20L18.072 20L25 32L31.928 20L34.238 20L25 36Z" fill="#000" stroke="none"/>
+<path d="M25 20L25 57"/>
+<path d="M43.072 27.5L45.381 27.5L50 35.5L54.619 27.5L56.928 27.5L50 39.5Z" fill="#000" stroke="none"/>
+<path d="M50 27.5L50 57"/>
+</g>
+</svg>

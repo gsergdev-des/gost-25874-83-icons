@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>194 Движение ограниченное в двух направлениях</title>
+<desc>ГОСТ 25874-83, символ 194. Высота 0,50a, ширина 1,38a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="3" stroke-miterlimit="12">
+<path d="M4.5 25L4.5 50"/>
+<path d="M70.5 25L70.5 50"/>
+<path d="M12 37.5L63 37.5"/>
+<path d="M25.338 29.799L12 37.5L25.338 45.201"/>
+<path d="M49.662 45.201L63 37.5L49.662 29.799"/>
+</g>
+</svg>

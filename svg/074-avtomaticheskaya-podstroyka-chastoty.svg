@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>074 Автоматическая подстройка частоты</title>
+<desc>ГОСТ 25874-83, символ 074. Высота 0,60a, ширина 1,36a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<rect x="4.5" y="23.5" width="66" height="28"/>
+<path d="M50 23.5L50 51.5" stroke-width="4"/>
+<path d="M24.5 37.5L44.5 37.5"/>
+<path d="M35.175 42.884L44.5 37.5L35.175 32.116"/>
+<path d="M66.5 37.5L55.5 37.5"/>
+<path d="M64.825 32.116L55.5 37.5L64.825 42.884"/>
+</g>
+</svg>

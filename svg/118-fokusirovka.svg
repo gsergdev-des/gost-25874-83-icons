@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>118 Фокусировка</title>
+<desc>ГОСТ 25874-83, символ 118. Высота 0,98a, ширина 1,24a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<path d="M9.773 19.553A72 72 0 0 1 65.227 19.553A72 72 0 0 1 65.227 55.447A72 72 0 0 1 9.773 55.447A72 72 0 0 1 9.773 19.553Z"/>
+<path d="M7.913 29.8L67.087 45.2"/>
+<path d="M7.913 45.2L67.087 29.8"/>
+</g>
+</svg>

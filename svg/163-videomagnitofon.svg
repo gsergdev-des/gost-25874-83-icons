@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>163 Видеомагнитофон</title>
+<desc>ГОСТ 25874-83, символ 163. Высота 1,00a, ширина 1,43a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="17.75" cy="39" r="15"/>
+<circle cx="57.25" cy="39" r="15"/>
+<path d="M17.75 54L57.25 54"/>
+<path d="M27.665 7.998A25.2 25.2 0 0 1 47.335 7.998A25.2 25.2 0 0 1 47.335 19.502A25.2 25.2 0 0 1 27.665 19.502A25.2 25.2 0 0 1 27.665 7.998Z"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>187 Вентилятор</title>
+<desc>ГОСТ 25874-83, символ 187. Высота 1,04a, ширина 1,14a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="3" stroke-miterlimit="12">
+<circle cx="35" cy="37.5" r="24.5"/>
+<circle cx="35" cy="37.5" r="10"/>
+<path d="M35 13H64.5V28H57.583"/>
+</g>
+</svg>

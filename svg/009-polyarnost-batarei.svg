@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>009 Полярность батареи</title>
+<desc>ГОСТ 25874-83, символ 009. Высота 0,54a, ширина 1,40a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<rect x="9.5" y="25" width="62" height="25"/>
+<path d="M9.5 32H6.5a3 3 0 0 0-3 3v5a3 3 0 0 0 3 3H9.5"/>
+<path d="M14 37.5L30 37.5"/>
+<path d="M22 29.5L22 45.5"/>
+</g>
+</svg>

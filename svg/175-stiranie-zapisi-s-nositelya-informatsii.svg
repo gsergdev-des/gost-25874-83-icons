@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>175 Стирание записи с носителя информации</title>
+<desc>ГОСТ 25874-83, символ 175. Высота 1,20a, ширина 0,50a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<path d="M48 7.5L48 67.5" stroke-width="4"/>
+<path d="M25.707 30.707L39.293 44.293"/>
+<path d="M39.293 30.707L25.707 44.293"/>
+</g>
+</svg>

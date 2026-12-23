@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>106 Выброс</title>
+<desc>ГОСТ 25874-83, символ 106. Высота 1,25a, ширина 1,30a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="11.5" cy="62.25" r="6.5" fill="#000" stroke="none"/>
+<path d="M11.827 62.25L41.272 11.25A8 8 0 0 1 55.128 11.25L69 35.277"/>
+<path d="M57.51 28.643L69 35.277L69 22.009"/>
+</g>
+</svg>

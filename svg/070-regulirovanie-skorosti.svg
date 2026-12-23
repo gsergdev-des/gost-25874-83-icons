@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>070 Регулирование скорости</title>
+<desc>ГОСТ 25874-83, символ 070. Высота 0,64a, ширина 1,28a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<path d="M7.499 37.5L20.6 29.932L20.6 45.068Z"/>
+<path d="M21 37.5L44.5 37.5"/>
+<path d="M35.5 27.8L35.5 47.2"/>
+<path d="M67.501 37.5L42.8 23.232L42.8 51.768Z"/>
+</g>
+</svg>

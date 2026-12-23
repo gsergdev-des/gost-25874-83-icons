@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>029 Эффект или действие в направлении к исходной точке, нормальный режим</title>
+<desc>ГОСТ 25874-83, символ 029. Высота 0,36a, ширина 1,49a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<path d="M0.25 37.5L26 37.5"/>
+<path d="M11.912 45.634L26 37.5L11.912 29.366"/>
+<circle cx="37.5" cy="37.5" r="6.5" fill="#000" stroke="none"/>
+<path d="M74.75 37.5L49 37.5"/>
+<path d="M63.088 29.366L49 37.5L63.088 45.634"/>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>121 Насыщенность цвета</title>
+<desc>ГОСТ 25874-83, символ 121. Высота 1,16a, ширина 1,16a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="37.5" cy="37.5" r="28"/>
+<path d="M37.5 8.5A29 29 0 0 1 37.5 66.5V30.4A6.4 6.4 0 0 0 37.5 17.6ZM56 44a6.4 6.4 0 1 0-12.8 0a6.4 6.4 0 1 0 12.8 0Z" fill="#000" stroke="none" fill-rule="evenodd"/>
+<path d="M37.5 17.6A6.4 6.4 0 0 0 37.5 30.4Z" fill="#000" stroke="none"/>
+<circle cx="25.4" cy="44" r="6.4" fill="#000" stroke="none"/>
+</g>
+</svg>

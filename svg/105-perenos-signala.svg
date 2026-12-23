@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>105 Перенос сигнала</title>
+<desc>ГОСТ 25874-83, символ 105. Высота 1,00a, ширина 1,08a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<path d="M10.5 14.5L19.7 14.5L33 37.5L42 37.5L55.3 60.5L64.5 60.5" stroke-width="4"/>
+<path d="M64.5 13.5L55.9 13.5L42.05 37.5"/>
+<path d="M10.5 61.5L19.1 61.5L32.95 37.5"/>
+</g>
+</svg>

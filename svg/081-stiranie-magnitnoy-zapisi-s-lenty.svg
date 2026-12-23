@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>081 Стирание магнитной записи с ленты</title>
+<desc>ГОСТ 25874-83, символ 081. Высота 0,94a, ширина 1,36a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<circle cx="17.5" cy="25" r="13"/>
+<circle cx="57.5" cy="25" r="13"/>
+<path d="M17.5 38L57.5 38"/>
+<path d="M31.007 44.307L43.993 57.293"/>
+<path d="M43.993 44.307L31.007 57.293"/>
+</g>
+</svg>

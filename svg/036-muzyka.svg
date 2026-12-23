@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75mm" height="75mm" viewBox="0 0 75 75">
+<title>036 Музыка</title>
+<desc>ГОСТ 25874-83, символ 036. Высота 1,18a, ширина 1,08a, a = 50 мм. Поле 75×75 мм.</desc>
+<g fill="none" stroke="#000" stroke-width="2" stroke-miterlimit="12">
+<ellipse cx="16.95" cy="59.3" rx="9.9" ry="8" transform="rotate(-12 16.95 59.3)" fill="#000" stroke="none"/>
+<ellipse cx="51.3" cy="50.9" rx="9.9" ry="8" transform="rotate(-12 51.3 50.9)" fill="#000" stroke="none"/>
+<path d="M25.7 20L25.7 59.3"/>
+<path d="M60 10L60 50.9"/>
+<path d="M24.7 17.9L61 8.3L61 12.7L24.7 22.3Z" fill="#000" stroke="none"/>
+</g>
+</svg>
